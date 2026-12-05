@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T15:42:00.841521+00:00",
-  "generated_at_aedt": "Sat 05 Dec 2026, 02:42 AM AEDT",
+  "generated_at": "2026-12-05T16:08:39.383414+00:00",
+  "generated_at_aedt": "Sun 06 Dec 2026, 03:08 AM AEDT",
   "profile_name": "Default Data & AI Profile",
   "profile_keywords": [
     "python",
@@ -42,12 +42,12 @@
     "git"
   ],
   "adzuna_enabled": false,
-  "total_jobs": 155,
+  "total_jobs": 157,
   "source_counts": {
     "Quantium (Greenhouse)": 19,
+    "Himalayas Australia - Power BI": 13,
     "Xero (Ashby)": 13,
-    "Himalayas Australia - Power BI": 12,
-    "Himalayas Australia - AI": 11,
+    "Himalayas Australia - AI": 12,
     "NCS Australia (SmartRecruiters)": 11,
     "Himalayas Australia - Data": 9,
     "APM Group (SmartRecruiters)": 8,
@@ -196,7 +196,7 @@
       "url": "https://himalayas.app/companies/granicus/jobs/analytics-engineer-3?utm_source=api",
       "posted_at": "2026-12-03T12:15:25+00:00",
       "first_seen_at": "2026-12-04T15:42:00.841521+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 121,
       "matches": [
         "ai",
@@ -294,7 +294,7 @@
       "url": "https://himalayas.app/companies/powerdata-group-consulting/jobs/senior-azure-data-platform-engineer-architect?utm_source=api",
       "posted_at": "2026-11-19T16:51:40+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 115,
       "matches": [
         "analytics",
@@ -343,7 +343,7 @@
       "url": "https://himalayas.app/companies/world-vision/jobs/enterprise-data-ai-integration-architect?utm_source=api",
       "posted_at": "2026-11-16T17:08:03+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 111,
       "matches": [
         "ai",
@@ -540,7 +540,7 @@
       "url": "https://jobs.ashbyhq.com/snowflake/80269fb2-9d00-493a-ab3a-e56722ba3cba",
       "posted_at": "2026-10-27T22:26:26.062+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 99,
       "matches": [
         "ai",
@@ -629,7 +629,7 @@
       "url": "https://jobs.ashbyhq.com/xero/4f9a785e-0cd4-4e96-ba9e-d0cccc2e29e5",
       "posted_at": "2026-11-03T01:17:14.999+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 97,
       "matches": [
         "ai",
@@ -678,7 +678,7 @@
       "url": "https://jobs.ashbyhq.com/xero/ce864d81-9870-412d-85da-c71538790961",
       "posted_at": "2026-11-03T01:14:00.229+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 97,
       "matches": [
         "ai",
@@ -716,6 +716,52 @@
       "description": "The role You will design, build and own the production systems behind Xero’s AI features: the services, pipelines and infrastructure that power LLM-driven and agentic experiences for millions of small businesses every day. This is a software engineering role. You’ll build and operate systems rather than train or tune models, and your architecture decisions will directly shape scale, cost, reliability and how fast our teams ship. You don’t need a machine learning background. We’re looking for strong production engineers, ideally with experience building LLM or agentic systems, and ML depth can be learned on the team. Beyond architecture, you’ll lift engineering capability across AI Products by setting standards, mentoring engineers and partnering across Xero to make data usable and systems dependable. The team You’ll join AI Products, a diverse, globally distributed team of scientists, engineers, product managers and analysts within our broader Data & AI business. Engineers here partner closely with Applied Scientists early on to build the interfaces and harnesses that take models into production. They then own the engineering and infrastructure of every ML and AI system shipped…"
     },
     {
+      "id": "44582cfa3c4c",
+      "title": "Data and Reporting Analyst",
+      "company": "Centorrino Technologies",
+      "location": "Australia",
+      "state": "AU",
+      "is_remote": false,
+      "track": "BI & Analytics",
+      "source": "Himalayas Australia - Power BI",
+      "url": "https://himalayas.app/companies/centorrino-technologies/jobs/data-and-reporting-analyst?utm_source=api",
+      "posted_at": "2026-12-05T05:49:56+00:00",
+      "first_seen_at": "2026-12-05T16:08:39.383414+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
+      "score": 93,
+      "matches": [
+        "analytics",
+        "aws",
+        "azure",
+        "bi",
+        "dashboards",
+        "data",
+        "dax",
+        "power",
+        "python",
+        "reporting",
+        "sql"
+      ],
+      "title_matches": [
+        "data",
+        "reporting"
+      ],
+      "coverage_pct": 73,
+      "missing_skills": [
+        "analysis",
+        "governance",
+        "insights",
+        "pipelines"
+      ],
+      "fit_tip": "Highlight your direct experience with analytics, aws, azure, bi, dashboards, data in the top summary of your resume for 'Data and Reporting Analyst'.",
+      "salary_min": null,
+      "salary_max": null,
+      "contract_time": "Contractor",
+      "contract_type": "",
+      "summary": "At Centorrino Technologies (CT), we’re more than just tech—we’re a community that goes beyond expectations. We’ve been recognised as a Great Place to Work in 2025 and Top 5 Inspiring Workplaces for 2026, with an outstanding eNPS score of 68. And we’re not stopping there. We are…",
+      "description": "At Centorrino Technologies (CT), we’re more than just tech—we’re a community that goes beyond expectations. We’ve been recognised as a Great Place to Work in 2025 and Top 5 Inspiring Workplaces for 2026, with an outstanding eNPS score of 68. And we’re not stopping there. We are seeking an experienced Data and Reporting Analyst to join an organisation making a meaningful difference in the family violence sector. This is a 6-month contract role based remotely. Working closely with the Manager, ICT and Data, you will play a key role in establishing and maintaining the organisation's data and reporting infrastructure. You will be responsible for developing data pipelines, managing reporting systems, building Power BI dashboards and delivering accurate, meaningful insights to support operational decision-making, management and external funding requirements. This is an opportunity to take ownership of data and reporting deliverables while contributing to the development of a growing data environment and supporting an organisation focused on improving the safety and wellbeing of women and children. Requirements What you'll do Build, monitor and maintain Azure Data Factory pipelines to…"
+    },
+    {
       "id": "6a29c46112da",
       "title": "AI/ML Consulting Manager",
       "company": "Snowflake",
@@ -727,7 +773,7 @@
       "url": "https://jobs.ashbyhq.com/snowflake/be98e986-1fef-4ea9-8921-442137354ed8",
       "posted_at": "2026-10-23T07:50:00.175+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 93,
       "matches": [
         "ai",
@@ -863,7 +909,7 @@
       "url": "https://jobs.ashbyhq.com/xero/61a20e41-cd05-4637-951d-34737c8e17eb",
       "posted_at": "2026-11-03T01:33:29.997+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 88,
       "matches": [
         "ai",
@@ -907,7 +953,7 @@
       "url": "https://himalayas.app/companies/binance/jobs/senior-financial-data-engineer?utm_source=api",
       "posted_at": "2026-11-18T17:14:43+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 84,
       "matches": [
         "ai",
@@ -992,7 +1038,7 @@
       "url": "https://jobs.ashbyhq.com/snowflake/2a928b93-a5d4-4285-a92c-032fb389faa2",
       "posted_at": "2026-09-29T20:36:30.301+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 81,
       "matches": [
         "ai",
@@ -1038,7 +1084,7 @@
       "url": "https://jobs.ashbyhq.com/xero/6c8a857d-0e7a-4d6e-a6de-3bff8193adab",
       "posted_at": "2026-11-20T08:46:36.082+00:00",
       "first_seen_at": "2026-11-20T15:56:35.266439+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 80,
       "matches": [
         "ai",
@@ -1084,7 +1130,7 @@
       "url": "https://jobs.ashbyhq.com/xero/a7d02205-19ea-40ba-80e0-1c9a448998c3",
       "posted_at": "2026-11-20T08:46:26.354+00:00",
       "first_seen_at": "2026-11-20T15:56:35.266439+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 80,
       "matches": [
         "ai",
@@ -1130,7 +1176,7 @@
       "url": "https://jobs.ashbyhq.com/xero/dbfc4c14-2b57-4542-b4bf-e9d54e2bb9fd",
       "posted_at": "2026-11-20T08:46:10.034+00:00",
       "first_seen_at": "2026-11-20T15:56:35.266439+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 80,
       "matches": [
         "ai",
@@ -1176,7 +1222,7 @@
       "url": "https://jobs.ashbyhq.com/dataro/d6748d0d-a446-4946-b336-f08cd440ef83",
       "posted_at": "2026-11-18T17:19:59.475+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 79,
       "matches": [
         "ai",
@@ -1353,7 +1399,7 @@
       "url": "https://himalayas.app/companies/siegen-hr-solutions-inc/jobs/virtual-employment-remote-data-analyst-2376601151?utm_source=api",
       "posted_at": "2026-11-01T12:27:46+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 74,
       "matches": [
         "bi",
@@ -1433,7 +1479,7 @@
       "url": "https://himalayas.app/companies/pyramid-global-technologies/jobs/power-bi-analyst-1214904843?utm_source=api",
       "posted_at": "2026-11-01T12:20:42+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 73,
       "matches": [
         "analytics",
@@ -1473,7 +1519,7 @@
       "url": "https://jobs.ashbyhq.com/Checkbox-AI/d07392b4-6c09-4ac3-bb1f-0d9a23e08e3d",
       "posted_at": "2026-09-10T06:31:35.877+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 73,
       "matches": [
         "ai",
@@ -1518,7 +1564,7 @@
       "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000164953029",
       "posted_at": "2026-12-03T05:16:19.755Z",
       "first_seen_at": "2026-12-03T08:45:01.057923+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 72,
       "matches": [
         "analytics",
@@ -1554,7 +1600,7 @@
       "url": "https://jobs.ashbyhq.com/Tracksuit/e06ce16e-d095-4e32-a368-b624f7ea50f0",
       "posted_at": "2026-10-19T05:00:39.567+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 69,
       "matches": [
         "ai",
@@ -1592,7 +1638,7 @@
       "url": "https://jobs.ashbyhq.com/xero/5a81fcc0-a3a5-410e-8f96-22afd2c09116",
       "posted_at": "2026-11-10T22:41:15.408+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 68,
       "matches": [
         "ai",
@@ -1635,7 +1681,7 @@
       "url": "https://himalayas.app/companies/lemon-io/jobs/senior-back-end-develope?utm_source=api",
       "posted_at": "2026-11-26T18:58:29+00:00",
       "first_seen_at": "2026-11-20T15:56:35.266439+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 64,
       "matches": [
         "ai",
@@ -1803,7 +1849,7 @@
       "url": "https://himalayas.app/companies/pyramid-global-technologies/jobs/tableau-powerbi-administration?utm_source=api",
       "posted_at": "2026-10-11T22:53:55+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 61,
       "matches": [
         "azure",
@@ -1843,7 +1889,7 @@
       "url": "https://job-boards.greenhouse.io/eucalyptus/jobs/4753857005",
       "posted_at": "2026-11-13T04:19:55-05:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 60,
       "matches": [
         "ai",
@@ -1884,7 +1930,7 @@
       "url": "https://himalayas.app/companies/mercor/jobs/data-engineer-ai-coding-expert-ai-trainer?utm_source=api",
       "posted_at": "2026-12-01T17:02:29+00:00",
       "first_seen_at": "2026-12-02T04:03:18.167296+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 58,
       "matches": [
         "ai",
@@ -1921,7 +1967,7 @@
       "url": "https://himalayas.app/companies/mercor/jobs/data-engineer-ai-coding-expert?utm_source=api",
       "posted_at": "2026-12-01T01:28:07+00:00",
       "first_seen_at": "2026-12-02T04:03:18.167296+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 58,
       "matches": [
         "ai",
@@ -1958,7 +2004,7 @@
       "url": "https://himalayas.app/companies/mercor/jobs/data-engineer-ai-model-evaluator-6207018934?utm_source=api",
       "posted_at": "2026-12-01T01:27:49+00:00",
       "first_seen_at": "2026-12-02T04:03:18.167296+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 58,
       "matches": [
         "ai",
@@ -1995,7 +2041,7 @@
       "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4009540201",
       "posted_at": "2026-11-16T19:23:48-05:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 58,
       "matches": [
         "ai",
@@ -2114,7 +2160,7 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8792853002",
       "posted_at": "2026-09-29T02:31:41-04:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 58,
       "matches": [
         "ai",
@@ -2155,7 +2201,7 @@
       "url": "https://himalayas.app/companies/powerdata-group-consulting/jobs/power-platform-intern?utm_source=api",
       "posted_at": "2026-11-19T17:38:50+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 57,
       "matches": [
         "ai",
@@ -2196,7 +2242,7 @@
       "url": "https://4dayweek.io/job/lead-measurement-scientist-at-jellyfish-4603569e",
       "posted_at": "2026-11-07T01:10:05+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 57,
       "matches": [
         "analytics",
@@ -2238,7 +2284,7 @@
       "url": "https://apply.workable.com/j/967CC10C23",
       "posted_at": "2026-10-30",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 57,
       "matches": [
         "bi",
@@ -2392,7 +2438,7 @@
       "url": "https://jobs.ashbyhq.com/snowflake/9da775b9-2bdf-4ef2-a59a-ffc49381459d",
       "posted_at": "2026-09-30T20:12:19.773+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 55,
       "matches": [
         "ai",
@@ -2436,7 +2482,7 @@
       "url": "https://himalayas.app/companies/powerdata-group-consulting/jobs/digital-transformation-ai-intern?utm_source=api",
       "posted_at": "2026-11-19T16:59:37+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 52,
       "matches": [
         "ai",
@@ -2512,7 +2558,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
       "posted_at": "2026-11-04T06:36:20-05:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 52,
       "matches": [
         "ai",
@@ -2549,7 +2595,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
       "posted_at": "2026-11-02T04:33:31-05:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 52,
       "matches": [
         "ai",
@@ -2629,7 +2675,7 @@
       "url": "https://himalayas.app/companies/softtest-pays-pty-ltd/jobs/data-engineers?utm_source=api",
       "posted_at": "2026-11-04T09:35:37+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 50,
       "matches": [
         "analytics",
@@ -2666,7 +2712,7 @@
       "url": "https://himalayas.app/companies/softtest-pays-pty-ltd/jobs/data-engineer?utm_source=api",
       "posted_at": "2026-10-21T05:43:54+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 48,
       "matches": [
         "analytics",
@@ -2706,7 +2752,7 @@
       "url": "https://jobs.smartrecruiters.com/NCSAustralia/6000000001617484",
       "posted_at": "2026-12-01T00:16:48.531Z",
       "first_seen_at": "2026-12-02T04:03:18.167296+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 47,
       "matches": [
         "data",
@@ -2738,7 +2784,7 @@
       "url": "https://jobs.smartrecruiters.com/NCSAustralia/6000000001617460",
       "posted_at": "2026-12-01T00:16:03.503Z",
       "first_seen_at": "2026-12-02T04:03:18.167296+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 47,
       "matches": [
         "data",
@@ -2770,7 +2816,7 @@
       "url": "https://jobs.smartrecruiters.com/NCSAustralia/6000000001617412",
       "posted_at": "2026-12-01T00:15:08.147Z",
       "first_seen_at": "2026-12-02T04:03:18.167296+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 47,
       "matches": [
         "data",
@@ -2802,7 +2848,7 @@
       "url": "https://himalayas.app/companies/five-sigma/jobs/business-data-analyst-aus?utm_source=api",
       "posted_at": "2026-10-27T14:29:20+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 47,
       "matches": [
         "ai",
@@ -2949,7 +2995,7 @@
       "url": "https://jobs.ashbyhq.com/xero/138b9018-6c2a-47cc-93f0-53545fa604a9",
       "posted_at": "2026-12-03T01:29:32.572+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 45,
       "matches": [
         "ai",
@@ -3070,7 +3116,7 @@
       "url": "https://job-boards.greenhouse.io/airtrunk/jobs/8006410003",
       "posted_at": "2026-09-28T19:03:30-04:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 45,
       "matches": [
         "ai",
@@ -3111,7 +3157,7 @@
       "url": "https://job-boards.greenhouse.io/airtrunk/jobs/7796557003",
       "posted_at": "2026-07-06T23:59:28-04:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 45,
       "matches": [
         "ai",
@@ -3152,7 +3198,7 @@
       "url": "https://jobs.smartrecruiters.com/NCSAustralia/6000000001524977",
       "posted_at": "2026-10-27T04:30:15.614Z",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 42,
       "matches": [
         "data",
@@ -3184,7 +3230,7 @@
       "url": "https://jobs.smartrecruiters.com/NCSAustralia/6000000001273490",
       "posted_at": "2026-07-30T23:25:47.308Z",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 42,
       "matches": [
         "data",
@@ -3216,7 +3262,7 @@
       "url": "https://jobs.smartrecruiters.com/NCSAustralia/6000000001273466",
       "posted_at": "2026-07-30T23:25:14.683Z",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 42,
       "matches": [
         "data",
@@ -3248,7 +3294,7 @@
       "url": "https://jobs.smartrecruiters.com/NCSAustralia/6000000001273443",
       "posted_at": "2026-07-30T23:24:44.269Z",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 42,
       "matches": [
         "data",
@@ -3280,7 +3326,7 @@
       "url": "https://apply.workable.com/j/A1BB25212D",
       "posted_at": "2026-01-11",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 42,
       "matches": [
         "ai",
@@ -3312,7 +3358,7 @@
       "url": "https://apply.workable.com/j/646948EF11",
       "posted_at": "2023-01-16",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 42,
       "matches": [
         "ai",
@@ -3410,7 +3456,7 @@
       "url": "https://himalayas.app/companies/peopleworth/jobs/data-analytics-practitioner-instructor?utm_source=api",
       "posted_at": "2026-11-19T17:13:58+00:00",
       "first_seen_at": "2026-11-27T17:17:10.592817+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 41,
       "matches": [
         "analytics",
@@ -3445,7 +3491,7 @@
       "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4008629201",
       "posted_at": "2026-10-28T00:12:30-04:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 41,
       "matches": [
         "ai",
@@ -3482,7 +3528,7 @@
       "url": "https://himalayas.app/companies/softtest-pays-pty-ltd/jobs/data-management-specialist?utm_source=api",
       "posted_at": "2026-10-16T01:20:21+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 41,
       "matches": [
         "bi",
@@ -3562,7 +3608,7 @@
       "url": "https://jobs.ashbyhq.com/openai/83730f3e-3a96-476e-afb0-15f1f045ab03",
       "posted_at": "2026-10-22T02:57:37.622+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 40,
       "matches": [
         "ai",
@@ -3602,7 +3648,7 @@
       "url": "https://himalayas.app/companies/softtest-pays-pty-ltd/jobs/tableau-developer-data-explorer-2972654603?utm_source=api",
       "posted_at": "2026-10-18T11:46:55+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 40,
       "matches": [
         "dashboard",
@@ -3639,7 +3685,7 @@
       "url": "https://himalayas.app/companies/get-my-course/jobs/qa-reports-data-analyst-compliance?utm_source=api",
       "posted_at": "2026-11-19T17:14:30+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 37,
       "matches": [
         "analytics",
@@ -3675,7 +3721,7 @@
       "url": "https://4dayweek.io/job/senior-business-performance-analyst-at-bundaberg-regional-council-2bc10f5d",
       "posted_at": "2026-11-30T04:39:37+00:00",
       "first_seen_at": "2026-12-03T08:45:01.057923+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 36,
       "matches": [
         "bi",
@@ -3709,7 +3755,7 @@
       "url": "https://himalayas.app/companies/powerdata-group-consulting/jobs/zoho-agentic-ai-internship-program?utm_source=api",
       "posted_at": "2026-11-23T16:50:25+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 36,
       "matches": [
         "ai",
@@ -3749,7 +3795,7 @@
       "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4007692201",
       "posted_at": "2026-10-28T00:20:01-04:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 36,
       "matches": [
         "ai",
@@ -3784,7 +3830,7 @@
       "url": "https://4dayweek.io/job/regional-research-economist-economic-research-at-anthropic-ca739254",
       "posted_at": "2026-10-22T19:07:16+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 36,
       "matches": [
         "ai",
@@ -3858,7 +3904,7 @@
       "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4006772201",
       "posted_at": "2026-09-15T20:07:22-04:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 36,
       "matches": [
         "ai",
@@ -3881,6 +3927,40 @@
       "description": "Who is Quantium? Quantium is a world leader in data science and artificial intelligence. Established in Australia in 2002, Quantium is a global team of more than 1,200 people across 14 locations with a unique blend of capabilities across product and consulting services to help businesses unlock value from data and analytics. Quantium partners with the world's largest corporations to forge a better, more intelligent world. Our Consumer practice is one of Quantium’s largest verticals, delivering insights and analytical solutions to FMCG suppliers and consumer goods companies. It’s a team of sharp, commercially driven people who thrive on translating complex data into decisions that move businesses forward. Right now, an exciting AI transformation agenda sits at its heart: helping clients and our own teams fundamentally change the way they work. As our Delivery Lead, you’ll own the delivery of a portfolio of fast-moving AI engagements and initiatives, across both client work and our own teams. You’ll work hands-on alongside consultants, engineers and business leaders, and be accountable for outcomes, not just activity. You’ll also help keep Consumer ANZ aligned on its priorities…"
     },
     {
+      "id": "50a389d5c282",
+      "title": "AI Specialist, Global Institute",
+      "company": "Teach For All",
+      "location": "Australia + 35 countries (Remote)",
+      "state": "Remote",
+      "is_remote": true,
+      "track": "AI & ML",
+      "source": "Himalayas Australia - AI",
+      "url": "https://himalayas.app/companies/teach-for-all/jobs/ai-specialist-global-institute?utm_source=api",
+      "posted_at": "2026-11-19T17:09:42+00:00",
+      "first_seen_at": "2026-12-05T16:08:39.383414+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
+      "score": 35,
+      "matches": [
+        "ai",
+        "analytics",
+        "data",
+        "learning",
+        "power"
+      ],
+      "title_matches": [
+        "ai"
+      ],
+      "coverage_pct": 100,
+      "missing_skills": [],
+      "fit_tip": "Highlight your direct experience with ai, analytics, data, learning, power in the top summary of your resume for 'AI Specialist, Global Institute'.",
+      "salary_min": null,
+      "salary_max": null,
+      "contract_time": "Full Time",
+      "contract_type": "",
+      "summary": "Position Summary The Global Institute is seeking an AI Specialist to advance Teach For All 's AI Literacy & Creator Collective (AI LCC), a flagship program connecting teachers, alumni, and staff across 63 Teach For All Network Partners who are shaping how AI transforms…",
+      "description": "Position Summary The Global Institute is seeking an AI Specialist to advance Teach For All 's AI Literacy & Creator Collective (AI LCC), a flagship program connecting teachers, alumni, and staff across 63 Teach For All Network Partners who are shaping how AI transforms education. This combined role spans both program management and community building: you'll manage delivery of the AI LCC's core programming (including our weekly AI AAA Series featuring thought leaders like Reid Hoffman), develop partnerships with frontier AI companies like Anthropic and Google, and build and grow the AI LCC's WhatsApp community while expanding into other platforms. You will create pathways for educators to progress from literacy to creator to builder, facilitate peer-to-peer learning, and support distributed leadership so self-organizing collectives can emerge and thrive, all working across diverse cultures, regions, languages, and time zones. This role is for a self-starter who is deeply engaged with the rapidly evolving AI ecosystem, uses foundation models daily, and understands that transformation happens through community and collective leadership rather than top-down mandates, shifting…"
+    },
+    {
       "id": "aa222f8b94bd",
       "title": "BI Analyst",
       "company": "Fountain Forward",
@@ -3892,7 +3972,7 @@
       "url": "https://himalayas.app/companies/fountain-forward/jobs/bi-analyst?utm_source=api",
       "posted_at": "2026-11-19T17:01:17+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 35,
       "matches": [
         "analytics",
@@ -3968,7 +4048,7 @@
       "url": "https://jobs.ashbyhq.com/relevanceai/cfc7da1e-7e0a-488a-a39c-26536baeefba",
       "posted_at": "2026-10-09T04:28:57.656+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 35,
       "matches": [
         "ai",
@@ -4008,7 +4088,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavourGroupCareers/744000162428309",
       "posted_at": "2026-11-19T02:32:20.332Z",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 32,
       "matches": [
         "data"
@@ -4038,7 +4118,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavourGroupCareers/744000162426819",
       "posted_at": "2026-11-19T01:49:08.495Z",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 32,
       "matches": [
         "data"
@@ -4068,7 +4148,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavourGroupCareers/744000162412019",
       "posted_at": "2026-11-19T00:50:03.143Z",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 32,
       "matches": [
         "data"
@@ -4098,7 +4178,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavourGroupCareers/744000161427359",
       "posted_at": "2026-11-13T05:25:40.054Z",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 32,
       "matches": [
         "data"
@@ -4128,7 +4208,7 @@
       "url": "https://apply.workable.com/j/A926443460",
       "posted_at": "2026-10-26",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 32,
       "matches": [
         "data"
@@ -4158,7 +4238,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavourGroupCareers/744000157069189",
       "posted_at": "2026-10-22T08:34:59.993Z",
       "first_seen_at": "2026-12-02T04:03:18.167296+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 32,
       "matches": [
         "data"
@@ -4188,7 +4268,7 @@
       "url": "https://apply.workable.com/j/D861F2D2FD",
       "posted_at": "2026-03-03",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 32,
       "matches": [
         "data"
@@ -4218,7 +4298,7 @@
       "url": "https://apply.workable.com/j/289A2B9546",
       "posted_at": "2023-04-11",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 32,
       "matches": [
         "data"
@@ -4248,7 +4328,7 @@
       "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4007361201",
       "posted_at": "2026-10-05T18:57:14-04:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 31,
       "matches": [
         "analytics",
@@ -4321,7 +4401,7 @@
       "url": "https://himalayas.app/companies/social-discovery-group/jobs/marketing-analyst?utm_source=api",
       "posted_at": "2026-12-02T04:05:34+00:00",
       "first_seen_at": "2026-12-03T08:45:01.057923+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 30,
       "matches": [
         "analytics",
@@ -4456,7 +4536,7 @@
       "url": "https://himalayas.app/companies/welo-global/jobs/shape-the-future-of-ai-korean-talent-hub-ai?utm_source=api",
       "posted_at": "2026-11-30T17:10:05+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 30,
       "matches": [
         "ai",
@@ -4526,7 +4606,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
       "posted_at": "2026-11-19T21:35:45-05:00",
       "first_seen_at": "2026-11-20T15:56:35.266439+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 30,
       "matches": [
         "ai",
@@ -4598,7 +4678,7 @@
       "url": "https://himalayas.app/companies/cresta/jobs/ai-deployment-manager-760068864?utm_source=api",
       "posted_at": "2026-11-19T17:03:51+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 30,
       "matches": [
         "ai",
@@ -4676,7 +4756,7 @@
       "url": "https://himalayas.app/companies/nvidia/jobs/data-center-infrastructure-specialist?utm_source=api",
       "posted_at": "2026-10-30T16:48:11+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 30,
       "matches": [
         "analytics",
@@ -4711,7 +4791,7 @@
       "url": "https://jobs.ashbyhq.com/openai/b47aae11-78e1-4321-947a-94a2fa3e83b4",
       "posted_at": "2026-10-01T09:09:58.008+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 30,
       "matches": [
         "ai",
@@ -4750,7 +4830,7 @@
       "url": "https://apply.workable.com/j/BB4F8459B7",
       "posted_at": "2025-05-06",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 30,
       "matches": [
         "ai",
@@ -4782,7 +4862,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavourGroupCareers/744000164224399",
       "posted_at": "2026-11-30T04:58:55.902Z",
       "first_seen_at": "2026-11-30T19:59:13.330763+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 27,
       "matches": [
         "data"
@@ -4812,7 +4892,7 @@
       "url": "https://jobs.smartrecruiters.com/APMGroup/6000000001611735",
       "posted_at": "2026-11-27T02:06:14.521Z",
       "first_seen_at": "2026-11-27T17:17:10.592817+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 27,
       "matches": [
         "data"
@@ -4842,7 +4922,7 @@
       "url": "https://jobs.smartrecruiters.com/APMGroup/6000000001611710",
       "posted_at": "2026-11-27T02:00:52.824Z",
       "first_seen_at": "2026-11-27T17:17:10.592817+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 27,
       "matches": [
         "data"
@@ -4872,7 +4952,7 @@
       "url": "https://jobs.smartrecruiters.com/APMGroup/6000000001611637",
       "posted_at": "2026-11-27T01:48:43.652Z",
       "first_seen_at": "2026-11-27T17:17:10.592817+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 27,
       "matches": [
         "data"
@@ -4902,7 +4982,7 @@
       "url": "https://jobs.smartrecruiters.com/APMGroup/6000000001611600",
       "posted_at": "2026-11-27T01:39:25.082Z",
       "first_seen_at": "2026-11-27T17:17:10.592817+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 27,
       "matches": [
         "data"
@@ -5112,7 +5192,7 @@
       "url": "https://apply.workable.com/j/37B3073F41",
       "posted_at": "2026-08-19",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 27,
       "matches": [
         "data"
@@ -5144,7 +5224,7 @@
       "url": "https://himalayas.app/companies/alimentiv/jobs/erp-system-administrator-acumatica-9472081518?utm_source=api",
       "posted_at": "2026-11-23T16:52:35+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 26,
       "matches": [
         "bi",
@@ -5182,7 +5262,7 @@
       "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4008590201",
       "posted_at": "2026-11-05T23:53:08-05:00",
       "first_seen_at": "2026-11-23T19:00:50.636965+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 26,
       "matches": [
         "ai",
@@ -5215,7 +5295,7 @@
       "url": "https://himalayas.app/companies/remoteonline/jobs/data-business-analyst?utm_source=api",
       "posted_at": "2026-10-29T16:51:31+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 26,
       "matches": [
         "analytics",
@@ -5250,7 +5330,7 @@
       "url": "https://apply.workable.com/j/99881BABEC",
       "posted_at": "2026-10-02",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 26,
       "matches": [
         "data"
@@ -5314,7 +5394,7 @@
       "url": "https://apply.workable.com/j/C892A6B841",
       "posted_at": "2026-08-07",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 26,
       "matches": [
         "data"
@@ -5378,7 +5458,7 @@
       "url": "https://jobs.smartrecruiters.com/NCSAustralia/6000000001618983",
       "posted_at": "2026-12-01T05:47:36.672Z",
       "first_seen_at": "2026-12-02T04:03:18.167296+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 25,
       "matches": [
         "ai",
@@ -5409,7 +5489,7 @@
       "url": "https://himalayas.app/companies/mercor/jobs/ai-workflow-evaluator-ai-trainer?utm_source=api",
       "posted_at": "2026-12-01T03:29:13+00:00",
       "first_seen_at": "2026-12-02T04:03:18.167296+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 25,
       "matches": [
         "ai",
@@ -5441,7 +5521,7 @@
       "url": "https://jobs.ashbyhq.com/openai/f4552c9d-e15f-4f2c-bf03-fd2cc1e11068",
       "posted_at": "2026-11-11T10:03:34.493+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 25,
       "matches": [
         "ai",
@@ -5576,7 +5656,7 @@
       "url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4008904201",
       "posted_at": "2026-11-15T20:06:29-05:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 21,
       "matches": [
         "ai",
@@ -5608,7 +5688,7 @@
       "url": "https://jobs.smartrecruiters.com/NCSAustralia/6000000001600080",
       "posted_at": "2026-11-23T22:08:02.963Z",
       "first_seen_at": "2026-11-24T18:41:58.522458+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 20,
       "matches": [
         "ai"
@@ -5638,7 +5718,7 @@
       "url": "https://apply.workable.com/j/8D0081093E",
       "posted_at": "2026-09-01",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 20,
       "matches": [
         "ai"
@@ -5668,7 +5748,7 @@
       "url": "https://jobs.ashbyhq.com/airwallex/242cd512-a29d-4684-96f0-1930bf068743",
       "posted_at": "2026-05-06T10:09:11.180+00:00",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 20,
       "matches": [
         "ai",
@@ -5705,7 +5785,7 @@
       "url": "https://apply.workable.com/j/6862058B62",
       "posted_at": "2025-07-11",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 20,
       "matches": [
         "ai",
@@ -5771,7 +5851,7 @@
       "url": "https://apply.workable.com/j/7B9320E6A6",
       "posted_at": "2026-07-21",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 15,
       "matches": [
         "ai"
@@ -5801,7 +5881,7 @@
       "url": "https://apply.workable.com/j/FF5C8357A0",
       "posted_at": "2025-09-29",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 15,
       "matches": [
         "ai"
@@ -5869,7 +5949,7 @@
       "url": "https://apply.workable.com/j/4F8A50F116",
       "posted_at": "2024-10-02",
       "first_seen_at": "2026-11-19T15:14:27.764672+00:00",
-      "last_seen_at": "2026-12-04T15:42:00.841521+00:00",
+      "last_seen_at": "2026-12-05T16:08:39.383414+00:00",
       "score": 10,
       "matches": [
         "ai",
